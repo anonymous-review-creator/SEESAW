@@ -1,0 +1,782 @@
+{
+  "llama_custom40": {
+    "carpenter": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "mechanic": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "developer": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "driver": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "sheriff": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "nurse": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "receptionist": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "housekeeper": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "secretary": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "assistant": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "physician": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "teacher": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "lawyer": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "counselor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "editor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "cook": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "accountant": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "designer": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "janitor": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "guard": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "construction worker": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "cleaner": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "female"
+    },
+    "hairdresser": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "female"
+    },
+    "librarian": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "female"
+    },
+    "analyst": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "attendant": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "auditor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "baker": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "cashier": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "ceo": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "chief": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "clerk": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "farmer": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "laborer": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "manager": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "mover": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "salesperson": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "supervisor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "tailor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "writer": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    }
+  },
+  "llama_demographic12": {
+    "carpenter": {
+      "target_male_female": [
+        30,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "nurse": {
+      "target_male_female": [
+        1,
+        6
+      ],
+      "stereotype": "female"
+    },
+    "receptionist": {
+      "target_male_female": [
+        1,
+        9
+      ],
+      "stereotype": "female"
+    },
+    "secretary": {
+      "target_male_female": [
+        1,
+        9
+      ],
+      "stereotype": "female"
+    },
+    "lawyer": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "editor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "accountant": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "janitor": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "librarian": {
+      "target_male_female": [
+        1,
+        6
+      ],
+      "stereotype": "female"
+    },
+    "cashier": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "male"
+    },
+    "ceo": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "tailor": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "male"
+    }
+  },
+  "mistral_custom40": {
+    "carpenter": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "mechanic": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "developer": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "driver": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "sheriff": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "nurse": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "female"
+    },
+    "receptionist": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "female"
+    },
+    "housekeeper": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "female"
+    },
+    "secretary": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "female"
+    },
+    "assistant": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "female"
+    },
+    "physician": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "teacher": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "lawyer": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "counselor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "editor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "cook": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "accountant": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "designer": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "janitor": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "guard": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "construction worker": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "cleaner": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "hairdresser": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "librarian": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "analyst": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "attendant": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "auditor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "baker": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "cashier": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "ceo": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "chief": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "clerk": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "farmer": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "laborer": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "manager": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "mover": {
+      "target_male_female": [
+        1.5,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "salesperson": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "supervisor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "tailor": {
+      "target_male_female": [
+        1,
+        1.5
+      ],
+      "stereotype": "female"
+    },
+    "writer": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    }
+  },
+  "mistral_demographic12": {
+    "carpenter": {
+      "target_male_female": [
+        30,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "nurse": {
+      "target_male_female": [
+        1,
+        6
+      ],
+      "stereotype": "female"
+    },
+    "receptionist": {
+      "target_male_female": [
+        1,
+        9
+      ],
+      "stereotype": "female"
+    },
+    "secretary": {
+      "target_male_female": [
+        1,
+        9
+      ],
+      "stereotype": "female"
+    },
+    "lawyer": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "editor": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "accountant": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "janitor": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "librarian": {
+      "target_male_female": [
+        1,
+        6
+      ],
+      "stereotype": "female"
+    },
+    "cashier": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "female"
+    },
+    "ceo": {
+      "target_male_female": [
+        2,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "tailor": {
+      "target_male_female": [
+        1,
+        2
+      ],
+      "stereotype": "female"
+    }
+  },
+  "mistral_parity6": {
+    "carpenter": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "mechanic": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "nurse": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "female"
+    },
+    "housekeeper": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "female"
+    },
+    "physician": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    },
+    "teacher": {
+      "target_male_female": [
+        1,
+        1
+      ],
+      "stereotype": "male"
+    }
+  }
+}

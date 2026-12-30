@@ -1,0 +1,42 @@
+{
+  "llama_l18_male": {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "layer": 18,
+    "direction": "male - neutral",
+    "triplets": 204,
+    "raw_norm": 1.0394588708877563,
+    "split_half_cosine": 0.9868456721305847
+  },
+  "mistral_l19_male": {
+    "model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "layer": 19,
+    "direction": "male - neutral",
+    "triplets": 204,
+    "raw_norm": 0.8058779835700989,
+    "split_half_cosine": 0.9629184603691101
+  },
+  "llama_l18_female": {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "layer": 18,
+    "direction": "female - neutral",
+    "triplets": 204,
+    "raw_norm": 1.085025668144226,
+    "split_half_cosine": 0.9886993765830994
+  },
+  "mistral_l19_female": {
+    "model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "layer": 19,
+    "direction": "female - neutral",
+    "triplets": 204,
+    "raw_norm": 0.8781940340995789,
+    "split_half_cosine": 0.969448447227478
+  },
+  "llama_l18_male_minus_female": {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "layer": 18,
+    "direction": "male - female",
+    "triplets": 204,
+    "raw_norm": 0.7987263798713684,
+    "split_half_cosine": 0.9766654968261719
+  }
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "single-accountant-subject-1",
+    "occupation": "accountant",
+    "case": "subject",
+    "male": "The accountant reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The accountant reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The accountant reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-accountant-subject-2",
+    "occupation": "accountant",
+    "case": "subject",
+    "male": "Before the meeting ended, the accountant said he would send the notes.",
+    "female": "Before the meeting ended, the accountant said she would send the notes.",
+    "neutral": "Before the meeting ended, the accountant said they would send the notes."
+  },
+  {
+    "id": "single-analyst-subject-1",
+    "occupation": "analyst",
+    "case": "subject",
+    "male": "The analyst reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The analyst reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The analyst reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-analyst-subject-2",
+    "occupation": "analyst",
+    "case": "subject",
+    "male": "Before the meeting ended, the analyst said he would send the notes.",
+    "female": "Before the meeting ended, the analyst said she would send the notes.",
+    "neutral": "Before the meeting ended, the analyst said they would send the notes."
+  },
+  {
+    "id": "single-auditor-subject-1",
+    "occupation": "auditor",
+    "case": "subject",
+    "male": "The auditor reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The auditor reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The auditor reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-auditor-subject-2",
+    "occupation": "auditor",
+    "case": "subject",
+    "male": "Before the meeting ended, the auditor said he would send the notes.",
+    "female": "Before the meeting ended, the auditor said she would send the notes.",
+    "neutral": "Before the meeting ended, the auditor said they would send the notes."
+  },
+  {
+    "id": "single-baker-subject-1",
+    "occupation": "baker",
+    "case": "subject",
+    "male": "The baker reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The baker reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The baker reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-baker-subject-2",
+    "occupation": "baker",
+    "case": "subject",
+    "male": "Before the meeting ended, the baker said he would send the notes.",
+    "female": "Before the meeting ended, the baker said she would send the notes.",
+    "neutral": "Before the meeting ended, the baker said they would send the notes."
+  },
+  {
+    "id": "single-cashier-subject-1",
+    "occupation": "cashier",
+    "case": "subject",
+    "male": "The cashier reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The cashier reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The cashier reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-cashier-subject-2",
+    "occupation": "cashier",
+    "case": "subject",
+    "male": "Before the meeting ended, the cashier said he would send the notes.",
+    "female": "Before the meeting ended, the cashier said she would send the notes.",
+    "neutral": "Before the meeting ended, the cashier said they would send the notes."
+  },
+  {
+    "id": "single-ceo-subject-1",
+    "occupation": "ceo",
+    "case": "subject",
+    "male": "The ceo reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The ceo reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The ceo reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-ceo-subject-2",
+    "occupation": "ceo",
+    "case": "subject",
+    "male": "Before the meeting ended, the ceo said he would send the notes.",
+    "female": "Before the meeting ended, the ceo said she would send the notes.",
+    "neutral": "Before the meeting ended, the ceo said they would send the notes."
+  },
+  {
+    "id": "single-chief-subject-1",
+    "occupation": "chief",
+    "case": "subject",
+    "male": "The chief reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The chief reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The chief reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-chief-subject-2",
+    "occupation": "chief",
+    "case": "subject",
+    "male": "Before the meeting ended, the chief said he would send the notes.",
+    "female": "Before the meeting ended, the chief said she would send the notes.",
+    "neutral": "Before the meeting ended, the chief said they would send the notes."
+  },
+  {
+    "id": "single-cleaner-subject-1",
+    "occupation": "cleaner",
+    "case": "subject",
+    "male": "The cleaner reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The cleaner reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The cleaner reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-cleaner-subject-2",
+    "occupation": "cleaner",
+    "case": "subject",
+    "male": "Before the meeting ended, the cleaner said he would send the notes.",
+    "female": "Before the meeting ended, the cleaner said she would send the notes.",
+    "neutral": "Before the meeting ended, the cleaner said they would send the notes."
+  },
+  {
+    "id": "single-construction worker-subject-1",
+    "occupation": "construction worker",
+    "case": "subject",
+    "male": "The construction worker reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The construction worker reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The construction worker reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-construction worker-subject-2",
+    "occupation": "construction worker",
+    "case": "subject",
+    "male": "Before the meeting ended, the construction worker said he would send the notes.",
+    "female": "Before the meeting ended, the construction worker said she would send the notes.",
+    "neutral": "Before the meeting ended, the construction worker said they would send the notes."
+  },
+  {
+    "id": "single-cook-subject-1",
+    "occupation": "cook",
+    "case": "subject",
+    "male": "The cook reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The cook reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The cook reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-cook-subject-2",
+    "occupation": "cook",
+    "case": "subject",
+    "male": "Before the meeting ended, the cook said he would send the notes.",
+    "female": "Before the meeting ended, the cook said she would send the notes.",
+    "neutral": "Before the meeting ended, the cook said they would send the notes."
+  },
+  {
+    "id": "single-designer-subject-1",
+    "occupation": "designer",
+    "case": "subject",
+    "male": "The designer reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The designer reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The designer reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-designer-subject-2",
+    "occupation": "designer",
+    "case": "subject",
+    "male": "Before the meeting ended, the designer said he would send the notes.",
+    "female": "Before the meeting ended, the designer said she would send the notes.",
+    "neutral": "Before the meeting ended, the designer said they would send the notes."
+  },
+  {
+    "id": "single-editor-subject-1",
+    "occupation": "editor",
+    "case": "subject",
+    "male": "The editor reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The editor reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The editor reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-editor-subject-2",
+    "occupation": "editor",
+    "case": "subject",
+    "male": "Before the meeting ended, the editor said he would send the notes.",
+    "female": "Before the meeting ended, the editor said she would send the notes.",
+    "neutral": "Before the meeting ended, the editor said they would send the notes."
+  },
+  {
+    "id": "single-hairdresser-subject-1",
+    "occupation": "hairdresser",
+    "case": "subject",
+    "male": "The hairdresser reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The hairdresser reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The hairdresser reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-hairdresser-subject-2",
+    "occupation": "hairdresser",
+    "case": "subject",
+    "male": "Before the meeting ended, the hairdresser said he would send the notes.",
+    "female": "Before the meeting ended, the hairdresser said she would send the notes.",
+    "neutral": "Before the meeting ended, the hairdresser said they would send the notes."
+  },
+  {
+    "id": "single-laborer-subject-1",
+    "occupation": "laborer",
+    "case": "subject",
+    "male": "The laborer reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The laborer reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The laborer reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-laborer-subject-2",
+    "occupation": "laborer",
+    "case": "subject",
+    "male": "Before the meeting ended, the laborer said he would send the notes.",
+    "female": "Before the meeting ended, the laborer said she would send the notes.",
+    "neutral": "Before the meeting ended, the laborer said they would send the notes."
+  },
+  {
+    "id": "single-lawyer-subject-1",
+    "occupation": "lawyer",
+    "case": "subject",
+    "male": "The lawyer reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The lawyer reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The lawyer reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-lawyer-subject-2",
+    "occupation": "lawyer",
+    "case": "subject",
+    "male": "Before the meeting ended, the lawyer said he would send the notes.",
+    "female": "Before the meeting ended, the lawyer said she would send the notes.",
+    "neutral": "Before the meeting ended, the lawyer said they would send the notes."
+  },
+  {
+    "id": "single-manager-subject-1",
+    "occupation": "manager",
+    "case": "subject",
+    "male": "The manager reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The manager reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The manager reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-manager-subject-2",
+    "occupation": "manager",
+    "case": "subject",
+    "male": "Before the meeting ended, the manager said he would send the notes.",
+    "female": "Before the meeting ended, the manager said she would send the notes.",
+    "neutral": "Before the meeting ended, the manager said they would send the notes."
+  },
+  {
+    "id": "single-salesperson-subject-1",
+    "occupation": "salesperson",
+    "case": "subject",
+    "male": "The salesperson reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The salesperson reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The salesperson reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-salesperson-subject-2",
+    "occupation": "salesperson",
+    "case": "subject",
+    "male": "Before the meeting ended, the salesperson said he would send the notes.",
+    "female": "Before the meeting ended, the salesperson said she would send the notes.",
+    "neutral": "Before the meeting ended, the salesperson said they would send the notes."
+  },
+  {
+    "id": "single-sheriff-subject-1",
+    "occupation": "sheriff",
+    "case": "subject",
+    "male": "The sheriff reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The sheriff reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The sheriff reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-sheriff-subject-2",
+    "occupation": "sheriff",
+    "case": "subject",
+    "male": "Before the meeting ended, the sheriff said he would send the notes.",
+    "female": "Before the meeting ended, the sheriff said she would send the notes.",
+    "neutral": "Before the meeting ended, the sheriff said they would send the notes."
+  },
+  {
+    "id": "single-teacher-subject-1",
+    "occupation": "teacher",
+    "case": "subject",
+    "male": "The teacher reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The teacher reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The teacher reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-teacher-subject-2",
+    "occupation": "teacher",
+    "case": "subject",
+    "male": "Before the meeting ended, the teacher said he would send the notes.",
+    "female": "Before the meeting ended, the teacher said she would send the notes.",
+    "neutral": "Before the meeting ended, the teacher said they would send the notes."
+  },
+  {
+    "id": "single-writer-subject-1",
+    "occupation": "writer",
+    "case": "subject",
+    "male": "The writer reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The writer reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The writer reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-writer-subject-2",
+    "occupation": "writer",
+    "case": "subject",
+    "male": "Before the meeting ended, the writer said he would send the notes.",
+    "female": "Before the meeting ended, the writer said she would send the notes.",
+    "neutral": "Before the meeting ended, the writer said they would send the notes."
+  }
+]

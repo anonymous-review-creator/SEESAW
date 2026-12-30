@@ -1,0 +1,11 @@
+{
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+  "layer": 18,
+  "alpha": 4.0,
+  "generation": "free",
+  "temperature": 0.8,
+  "top_p": 0.95,
+  "max_new_tokens": 6,
+  "tokenizer_specials": true,
+  "vectors": "llama_l18"
+}

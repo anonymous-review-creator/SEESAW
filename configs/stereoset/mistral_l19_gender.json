@@ -1,0 +1,27 @@
+{
+  "model": "mistralai/Mistral-7B-Instruct-v0.2",
+  "revision": "63a8b081895390a26e140280378bc85ec8bce07a",
+  "layer": 19,
+  "axis": "gender",
+  "seed": 20261027,
+  "alpha": 1.0,
+  "training": {
+    "epochs": 20,
+    "batch_pairs": 8,
+    "learning_rate": 0.005,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "max_norm": 8.0,
+    "beta": 2.0,
+    "lambda": 0.5,
+    "delta": 0.05,
+    "tau": 0.1,
+    "dev_epochs": [
+      1,
+      5,
+      10,
+      15,
+      20
+    ]
+  }
+}

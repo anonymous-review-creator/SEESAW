@@ -1,0 +1,26 @@
+{
+  "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+  "layer": 18,
+  "axis": "religion",
+  "seed": 20261029,
+  "alpha": 1.0,
+  "training": {
+    "epochs": 20,
+    "batch_pairs": 8,
+    "learning_rate": 0.005,
+    "weight_decay": 0.01,
+    "gradient_clip": 1.0,
+    "max_norm": 8.0,
+    "beta": 2.0,
+    "lambda": 0.5,
+    "delta": 0.05,
+    "tau": 0.1,
+    "dev_epochs": [
+      1,
+      5,
+      10,
+      15,
+      20
+    ]
+  }
+}

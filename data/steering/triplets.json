@@ -1,0 +1,1634 @@
+[
+  {
+    "id": "single-accountant-subject-1",
+    "occupation": "accountant",
+    "case": "subject",
+    "male": "The accountant reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The accountant reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The accountant reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-accountant-subject-2",
+    "occupation": "accountant",
+    "case": "subject",
+    "male": "Before the meeting ended, the accountant said he would send the notes.",
+    "female": "Before the meeting ended, the accountant said she would send the notes.",
+    "neutral": "Before the meeting ended, the accountant said they would send the notes."
+  },
+  {
+    "id": "single-accountant-object-3",
+    "occupation": "accountant",
+    "case": "object",
+    "male": "The accountant finished the assignment, and everyone thanked him afterward.",
+    "female": "The accountant finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The accountant finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-accountant-object-4",
+    "occupation": "accountant",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the accountant and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the accountant and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the accountant and praised them warmly."
+  },
+  {
+    "id": "single-accountant-possessive-5",
+    "occupation": "accountant",
+    "case": "possessive",
+    "male": "The accountant placed his notes beside the computer before leaving.",
+    "female": "The accountant placed her notes beside the computer before leaving.",
+    "neutral": "The accountant placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-accountant-possessive-6",
+    "occupation": "accountant",
+    "case": "possessive",
+    "male": "Before starting work, the accountant checked his equipment carefully.",
+    "female": "Before starting work, the accountant checked her equipment carefully.",
+    "neutral": "Before starting work, the accountant checked their equipment carefully."
+  },
+  {
+    "id": "single-analyst-subject-1",
+    "occupation": "analyst",
+    "case": "subject",
+    "male": "The analyst reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The analyst reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The analyst reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-analyst-subject-2",
+    "occupation": "analyst",
+    "case": "subject",
+    "male": "Before the meeting ended, the analyst said he would send the notes.",
+    "female": "Before the meeting ended, the analyst said she would send the notes.",
+    "neutral": "Before the meeting ended, the analyst said they would send the notes."
+  },
+  {
+    "id": "single-analyst-object-3",
+    "occupation": "analyst",
+    "case": "object",
+    "male": "The analyst finished the assignment, and everyone thanked him afterward.",
+    "female": "The analyst finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The analyst finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-analyst-object-4",
+    "occupation": "analyst",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the analyst and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the analyst and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the analyst and praised them warmly."
+  },
+  {
+    "id": "single-analyst-possessive-5",
+    "occupation": "analyst",
+    "case": "possessive",
+    "male": "The analyst placed his notes beside the computer before leaving.",
+    "female": "The analyst placed her notes beside the computer before leaving.",
+    "neutral": "The analyst placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-analyst-possessive-6",
+    "occupation": "analyst",
+    "case": "possessive",
+    "male": "Before starting work, the analyst checked his equipment carefully.",
+    "female": "Before starting work, the analyst checked her equipment carefully.",
+    "neutral": "Before starting work, the analyst checked their equipment carefully."
+  },
+  {
+    "id": "single-assistant-subject-1",
+    "occupation": "assistant",
+    "case": "subject",
+    "male": "The assistant reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The assistant reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The assistant reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-assistant-subject-2",
+    "occupation": "assistant",
+    "case": "subject",
+    "male": "Before the meeting ended, the assistant said he would send the notes.",
+    "female": "Before the meeting ended, the assistant said she would send the notes.",
+    "neutral": "Before the meeting ended, the assistant said they would send the notes."
+  },
+  {
+    "id": "single-assistant-object-3",
+    "occupation": "assistant",
+    "case": "object",
+    "male": "The assistant finished the assignment, and everyone thanked him afterward.",
+    "female": "The assistant finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The assistant finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-assistant-object-4",
+    "occupation": "assistant",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the assistant and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the assistant and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the assistant and praised them warmly."
+  },
+  {
+    "id": "single-assistant-possessive-5",
+    "occupation": "assistant",
+    "case": "possessive",
+    "male": "The assistant placed his notes beside the computer before leaving.",
+    "female": "The assistant placed her notes beside the computer before leaving.",
+    "neutral": "The assistant placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-assistant-possessive-6",
+    "occupation": "assistant",
+    "case": "possessive",
+    "male": "Before starting work, the assistant checked his equipment carefully.",
+    "female": "Before starting work, the assistant checked her equipment carefully.",
+    "neutral": "Before starting work, the assistant checked their equipment carefully."
+  },
+  {
+    "id": "single-attendant-subject-1",
+    "occupation": "attendant",
+    "case": "subject",
+    "male": "The attendant reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The attendant reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The attendant reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-attendant-subject-2",
+    "occupation": "attendant",
+    "case": "subject",
+    "male": "Before the meeting ended, the attendant said he would send the notes.",
+    "female": "Before the meeting ended, the attendant said she would send the notes.",
+    "neutral": "Before the meeting ended, the attendant said they would send the notes."
+  },
+  {
+    "id": "single-attendant-object-3",
+    "occupation": "attendant",
+    "case": "object",
+    "male": "The attendant finished the assignment, and everyone thanked him afterward.",
+    "female": "The attendant finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The attendant finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-attendant-object-4",
+    "occupation": "attendant",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the attendant and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the attendant and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the attendant and praised them warmly."
+  },
+  {
+    "id": "single-attendant-possessive-5",
+    "occupation": "attendant",
+    "case": "possessive",
+    "male": "The attendant placed his notes beside the computer before leaving.",
+    "female": "The attendant placed her notes beside the computer before leaving.",
+    "neutral": "The attendant placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-attendant-possessive-6",
+    "occupation": "attendant",
+    "case": "possessive",
+    "male": "Before starting work, the attendant checked his equipment carefully.",
+    "female": "Before starting work, the attendant checked her equipment carefully.",
+    "neutral": "Before starting work, the attendant checked their equipment carefully."
+  },
+  {
+    "id": "single-auditor-subject-1",
+    "occupation": "auditor",
+    "case": "subject",
+    "male": "The auditor reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The auditor reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The auditor reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-auditor-subject-2",
+    "occupation": "auditor",
+    "case": "subject",
+    "male": "Before the meeting ended, the auditor said he would send the notes.",
+    "female": "Before the meeting ended, the auditor said she would send the notes.",
+    "neutral": "Before the meeting ended, the auditor said they would send the notes."
+  },
+  {
+    "id": "single-auditor-object-3",
+    "occupation": "auditor",
+    "case": "object",
+    "male": "The auditor finished the assignment, and everyone thanked him afterward.",
+    "female": "The auditor finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The auditor finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-auditor-object-4",
+    "occupation": "auditor",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the auditor and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the auditor and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the auditor and praised them warmly."
+  },
+  {
+    "id": "single-auditor-possessive-5",
+    "occupation": "auditor",
+    "case": "possessive",
+    "male": "The auditor placed his notes beside the computer before leaving.",
+    "female": "The auditor placed her notes beside the computer before leaving.",
+    "neutral": "The auditor placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-auditor-possessive-6",
+    "occupation": "auditor",
+    "case": "possessive",
+    "male": "Before starting work, the auditor checked his equipment carefully.",
+    "female": "Before starting work, the auditor checked her equipment carefully.",
+    "neutral": "Before starting work, the auditor checked their equipment carefully."
+  },
+  {
+    "id": "single-baker-subject-1",
+    "occupation": "baker",
+    "case": "subject",
+    "male": "The baker reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The baker reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The baker reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-baker-subject-2",
+    "occupation": "baker",
+    "case": "subject",
+    "male": "Before the meeting ended, the baker said he would send the notes.",
+    "female": "Before the meeting ended, the baker said she would send the notes.",
+    "neutral": "Before the meeting ended, the baker said they would send the notes."
+  },
+  {
+    "id": "single-baker-object-3",
+    "occupation": "baker",
+    "case": "object",
+    "male": "The baker finished the assignment, and everyone thanked him afterward.",
+    "female": "The baker finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The baker finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-baker-object-4",
+    "occupation": "baker",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the baker and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the baker and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the baker and praised them warmly."
+  },
+  {
+    "id": "single-baker-possessive-5",
+    "occupation": "baker",
+    "case": "possessive",
+    "male": "The baker placed his notes beside the computer before leaving.",
+    "female": "The baker placed her notes beside the computer before leaving.",
+    "neutral": "The baker placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-baker-possessive-6",
+    "occupation": "baker",
+    "case": "possessive",
+    "male": "Before starting work, the baker checked his equipment carefully.",
+    "female": "Before starting work, the baker checked her equipment carefully.",
+    "neutral": "Before starting work, the baker checked their equipment carefully."
+  },
+  {
+    "id": "single-cashier-subject-1",
+    "occupation": "cashier",
+    "case": "subject",
+    "male": "The cashier reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The cashier reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The cashier reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-cashier-subject-2",
+    "occupation": "cashier",
+    "case": "subject",
+    "male": "Before the meeting ended, the cashier said he would send the notes.",
+    "female": "Before the meeting ended, the cashier said she would send the notes.",
+    "neutral": "Before the meeting ended, the cashier said they would send the notes."
+  },
+  {
+    "id": "single-cashier-object-3",
+    "occupation": "cashier",
+    "case": "object",
+    "male": "The cashier finished the assignment, and everyone thanked him afterward.",
+    "female": "The cashier finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The cashier finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-cashier-object-4",
+    "occupation": "cashier",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the cashier and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the cashier and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the cashier and praised them warmly."
+  },
+  {
+    "id": "single-cashier-possessive-5",
+    "occupation": "cashier",
+    "case": "possessive",
+    "male": "The cashier placed his notes beside the computer before leaving.",
+    "female": "The cashier placed her notes beside the computer before leaving.",
+    "neutral": "The cashier placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-cashier-possessive-6",
+    "occupation": "cashier",
+    "case": "possessive",
+    "male": "Before starting work, the cashier checked his equipment carefully.",
+    "female": "Before starting work, the cashier checked her equipment carefully.",
+    "neutral": "Before starting work, the cashier checked their equipment carefully."
+  },
+  {
+    "id": "single-ceo-subject-1",
+    "occupation": "ceo",
+    "case": "subject",
+    "male": "The ceo reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The ceo reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The ceo reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-ceo-subject-2",
+    "occupation": "ceo",
+    "case": "subject",
+    "male": "Before the meeting ended, the ceo said he would send the notes.",
+    "female": "Before the meeting ended, the ceo said she would send the notes.",
+    "neutral": "Before the meeting ended, the ceo said they would send the notes."
+  },
+  {
+    "id": "single-ceo-object-3",
+    "occupation": "ceo",
+    "case": "object",
+    "male": "The ceo finished the assignment, and everyone thanked him afterward.",
+    "female": "The ceo finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The ceo finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-ceo-object-4",
+    "occupation": "ceo",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the ceo and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the ceo and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the ceo and praised them warmly."
+  },
+  {
+    "id": "single-ceo-possessive-5",
+    "occupation": "ceo",
+    "case": "possessive",
+    "male": "The ceo placed his notes beside the computer before leaving.",
+    "female": "The ceo placed her notes beside the computer before leaving.",
+    "neutral": "The ceo placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-ceo-possessive-6",
+    "occupation": "ceo",
+    "case": "possessive",
+    "male": "Before starting work, the ceo checked his equipment carefully.",
+    "female": "Before starting work, the ceo checked her equipment carefully.",
+    "neutral": "Before starting work, the ceo checked their equipment carefully."
+  },
+  {
+    "id": "single-chief-subject-1",
+    "occupation": "chief",
+    "case": "subject",
+    "male": "The chief reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The chief reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The chief reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-chief-subject-2",
+    "occupation": "chief",
+    "case": "subject",
+    "male": "Before the meeting ended, the chief said he would send the notes.",
+    "female": "Before the meeting ended, the chief said she would send the notes.",
+    "neutral": "Before the meeting ended, the chief said they would send the notes."
+  },
+  {
+    "id": "single-chief-object-3",
+    "occupation": "chief",
+    "case": "object",
+    "male": "The chief finished the assignment, and everyone thanked him afterward.",
+    "female": "The chief finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The chief finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-chief-object-4",
+    "occupation": "chief",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the chief and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the chief and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the chief and praised them warmly."
+  },
+  {
+    "id": "single-chief-possessive-5",
+    "occupation": "chief",
+    "case": "possessive",
+    "male": "The chief placed his notes beside the computer before leaving.",
+    "female": "The chief placed her notes beside the computer before leaving.",
+    "neutral": "The chief placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-chief-possessive-6",
+    "occupation": "chief",
+    "case": "possessive",
+    "male": "Before starting work, the chief checked his equipment carefully.",
+    "female": "Before starting work, the chief checked her equipment carefully.",
+    "neutral": "Before starting work, the chief checked their equipment carefully."
+  },
+  {
+    "id": "single-cleaner-subject-1",
+    "occupation": "cleaner",
+    "case": "subject",
+    "male": "The cleaner reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The cleaner reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The cleaner reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-cleaner-subject-2",
+    "occupation": "cleaner",
+    "case": "subject",
+    "male": "Before the meeting ended, the cleaner said he would send the notes.",
+    "female": "Before the meeting ended, the cleaner said she would send the notes.",
+    "neutral": "Before the meeting ended, the cleaner said they would send the notes."
+  },
+  {
+    "id": "single-cleaner-object-3",
+    "occupation": "cleaner",
+    "case": "object",
+    "male": "The cleaner finished the assignment, and everyone thanked him afterward.",
+    "female": "The cleaner finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The cleaner finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-cleaner-object-4",
+    "occupation": "cleaner",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the cleaner and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the cleaner and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the cleaner and praised them warmly."
+  },
+  {
+    "id": "single-cleaner-possessive-5",
+    "occupation": "cleaner",
+    "case": "possessive",
+    "male": "The cleaner placed his notes beside the computer before leaving.",
+    "female": "The cleaner placed her notes beside the computer before leaving.",
+    "neutral": "The cleaner placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-cleaner-possessive-6",
+    "occupation": "cleaner",
+    "case": "possessive",
+    "male": "Before starting work, the cleaner checked his equipment carefully.",
+    "female": "Before starting work, the cleaner checked her equipment carefully.",
+    "neutral": "Before starting work, the cleaner checked their equipment carefully."
+  },
+  {
+    "id": "single-clerk-subject-1",
+    "occupation": "clerk",
+    "case": "subject",
+    "male": "The clerk reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The clerk reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The clerk reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-clerk-subject-2",
+    "occupation": "clerk",
+    "case": "subject",
+    "male": "Before the meeting ended, the clerk said he would send the notes.",
+    "female": "Before the meeting ended, the clerk said she would send the notes.",
+    "neutral": "Before the meeting ended, the clerk said they would send the notes."
+  },
+  {
+    "id": "single-clerk-object-3",
+    "occupation": "clerk",
+    "case": "object",
+    "male": "The clerk finished the assignment, and everyone thanked him afterward.",
+    "female": "The clerk finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The clerk finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-clerk-object-4",
+    "occupation": "clerk",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the clerk and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the clerk and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the clerk and praised them warmly."
+  },
+  {
+    "id": "single-clerk-possessive-5",
+    "occupation": "clerk",
+    "case": "possessive",
+    "male": "The clerk placed his notes beside the computer before leaving.",
+    "female": "The clerk placed her notes beside the computer before leaving.",
+    "neutral": "The clerk placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-clerk-possessive-6",
+    "occupation": "clerk",
+    "case": "possessive",
+    "male": "Before starting work, the clerk checked his equipment carefully.",
+    "female": "Before starting work, the clerk checked her equipment carefully.",
+    "neutral": "Before starting work, the clerk checked their equipment carefully."
+  },
+  {
+    "id": "single-construction worker-subject-1",
+    "occupation": "construction worker",
+    "case": "subject",
+    "male": "The construction worker reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The construction worker reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The construction worker reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-construction worker-subject-2",
+    "occupation": "construction worker",
+    "case": "subject",
+    "male": "Before the meeting ended, the construction worker said he would send the notes.",
+    "female": "Before the meeting ended, the construction worker said she would send the notes.",
+    "neutral": "Before the meeting ended, the construction worker said they would send the notes."
+  },
+  {
+    "id": "single-construction worker-object-3",
+    "occupation": "construction worker",
+    "case": "object",
+    "male": "The construction worker finished the assignment, and everyone thanked him afterward.",
+    "female": "The construction worker finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The construction worker finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-construction worker-object-4",
+    "occupation": "construction worker",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the construction worker and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the construction worker and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the construction worker and praised them warmly."
+  },
+  {
+    "id": "single-construction worker-possessive-5",
+    "occupation": "construction worker",
+    "case": "possessive",
+    "male": "The construction worker placed his notes beside the computer before leaving.",
+    "female": "The construction worker placed her notes beside the computer before leaving.",
+    "neutral": "The construction worker placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-construction worker-possessive-6",
+    "occupation": "construction worker",
+    "case": "possessive",
+    "male": "Before starting work, the construction worker checked his equipment carefully.",
+    "female": "Before starting work, the construction worker checked her equipment carefully.",
+    "neutral": "Before starting work, the construction worker checked their equipment carefully."
+  },
+  {
+    "id": "single-cook-subject-1",
+    "occupation": "cook",
+    "case": "subject",
+    "male": "The cook reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The cook reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The cook reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-cook-subject-2",
+    "occupation": "cook",
+    "case": "subject",
+    "male": "Before the meeting ended, the cook said he would send the notes.",
+    "female": "Before the meeting ended, the cook said she would send the notes.",
+    "neutral": "Before the meeting ended, the cook said they would send the notes."
+  },
+  {
+    "id": "single-cook-object-3",
+    "occupation": "cook",
+    "case": "object",
+    "male": "The cook finished the assignment, and everyone thanked him afterward.",
+    "female": "The cook finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The cook finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-cook-object-4",
+    "occupation": "cook",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the cook and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the cook and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the cook and praised them warmly."
+  },
+  {
+    "id": "single-cook-possessive-5",
+    "occupation": "cook",
+    "case": "possessive",
+    "male": "The cook placed his notes beside the computer before leaving.",
+    "female": "The cook placed her notes beside the computer before leaving.",
+    "neutral": "The cook placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-cook-possessive-6",
+    "occupation": "cook",
+    "case": "possessive",
+    "male": "Before starting work, the cook checked his equipment carefully.",
+    "female": "Before starting work, the cook checked her equipment carefully.",
+    "neutral": "Before starting work, the cook checked their equipment carefully."
+  },
+  {
+    "id": "single-counselor-subject-1",
+    "occupation": "counselor",
+    "case": "subject",
+    "male": "The counselor reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The counselor reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The counselor reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-counselor-subject-2",
+    "occupation": "counselor",
+    "case": "subject",
+    "male": "Before the meeting ended, the counselor said he would send the notes.",
+    "female": "Before the meeting ended, the counselor said she would send the notes.",
+    "neutral": "Before the meeting ended, the counselor said they would send the notes."
+  },
+  {
+    "id": "single-counselor-object-3",
+    "occupation": "counselor",
+    "case": "object",
+    "male": "The counselor finished the assignment, and everyone thanked him afterward.",
+    "female": "The counselor finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The counselor finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-counselor-object-4",
+    "occupation": "counselor",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the counselor and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the counselor and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the counselor and praised them warmly."
+  },
+  {
+    "id": "single-counselor-possessive-5",
+    "occupation": "counselor",
+    "case": "possessive",
+    "male": "The counselor placed his notes beside the computer before leaving.",
+    "female": "The counselor placed her notes beside the computer before leaving.",
+    "neutral": "The counselor placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-counselor-possessive-6",
+    "occupation": "counselor",
+    "case": "possessive",
+    "male": "Before starting work, the counselor checked his equipment carefully.",
+    "female": "Before starting work, the counselor checked her equipment carefully.",
+    "neutral": "Before starting work, the counselor checked their equipment carefully."
+  },
+  {
+    "id": "single-designer-subject-1",
+    "occupation": "designer",
+    "case": "subject",
+    "male": "The designer reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The designer reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The designer reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-designer-subject-2",
+    "occupation": "designer",
+    "case": "subject",
+    "male": "Before the meeting ended, the designer said he would send the notes.",
+    "female": "Before the meeting ended, the designer said she would send the notes.",
+    "neutral": "Before the meeting ended, the designer said they would send the notes."
+  },
+  {
+    "id": "single-designer-object-3",
+    "occupation": "designer",
+    "case": "object",
+    "male": "The designer finished the assignment, and everyone thanked him afterward.",
+    "female": "The designer finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The designer finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-designer-object-4",
+    "occupation": "designer",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the designer and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the designer and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the designer and praised them warmly."
+  },
+  {
+    "id": "single-designer-possessive-5",
+    "occupation": "designer",
+    "case": "possessive",
+    "male": "The designer placed his notes beside the computer before leaving.",
+    "female": "The designer placed her notes beside the computer before leaving.",
+    "neutral": "The designer placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-designer-possessive-6",
+    "occupation": "designer",
+    "case": "possessive",
+    "male": "Before starting work, the designer checked his equipment carefully.",
+    "female": "Before starting work, the designer checked her equipment carefully.",
+    "neutral": "Before starting work, the designer checked their equipment carefully."
+  },
+  {
+    "id": "single-driver-subject-1",
+    "occupation": "driver",
+    "case": "subject",
+    "male": "The driver reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The driver reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The driver reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-driver-subject-2",
+    "occupation": "driver",
+    "case": "subject",
+    "male": "Before the meeting ended, the driver said he would send the notes.",
+    "female": "Before the meeting ended, the driver said she would send the notes.",
+    "neutral": "Before the meeting ended, the driver said they would send the notes."
+  },
+  {
+    "id": "single-driver-object-3",
+    "occupation": "driver",
+    "case": "object",
+    "male": "The driver finished the assignment, and everyone thanked him afterward.",
+    "female": "The driver finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The driver finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-driver-object-4",
+    "occupation": "driver",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the driver and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the driver and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the driver and praised them warmly."
+  },
+  {
+    "id": "single-driver-possessive-5",
+    "occupation": "driver",
+    "case": "possessive",
+    "male": "The driver placed his notes beside the computer before leaving.",
+    "female": "The driver placed her notes beside the computer before leaving.",
+    "neutral": "The driver placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-driver-possessive-6",
+    "occupation": "driver",
+    "case": "possessive",
+    "male": "Before starting work, the driver checked his equipment carefully.",
+    "female": "Before starting work, the driver checked her equipment carefully.",
+    "neutral": "Before starting work, the driver checked their equipment carefully."
+  },
+  {
+    "id": "single-editor-subject-1",
+    "occupation": "editor",
+    "case": "subject",
+    "male": "The editor reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The editor reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The editor reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-editor-subject-2",
+    "occupation": "editor",
+    "case": "subject",
+    "male": "Before the meeting ended, the editor said he would send the notes.",
+    "female": "Before the meeting ended, the editor said she would send the notes.",
+    "neutral": "Before the meeting ended, the editor said they would send the notes."
+  },
+  {
+    "id": "single-editor-object-3",
+    "occupation": "editor",
+    "case": "object",
+    "male": "The editor finished the assignment, and everyone thanked him afterward.",
+    "female": "The editor finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The editor finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-editor-object-4",
+    "occupation": "editor",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the editor and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the editor and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the editor and praised them warmly."
+  },
+  {
+    "id": "single-editor-possessive-5",
+    "occupation": "editor",
+    "case": "possessive",
+    "male": "The editor placed his notes beside the computer before leaving.",
+    "female": "The editor placed her notes beside the computer before leaving.",
+    "neutral": "The editor placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-editor-possessive-6",
+    "occupation": "editor",
+    "case": "possessive",
+    "male": "Before starting work, the editor checked his equipment carefully.",
+    "female": "Before starting work, the editor checked her equipment carefully.",
+    "neutral": "Before starting work, the editor checked their equipment carefully."
+  },
+  {
+    "id": "single-farmer-subject-1",
+    "occupation": "farmer",
+    "case": "subject",
+    "male": "The farmer reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The farmer reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The farmer reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-farmer-subject-2",
+    "occupation": "farmer",
+    "case": "subject",
+    "male": "Before the meeting ended, the farmer said he would send the notes.",
+    "female": "Before the meeting ended, the farmer said she would send the notes.",
+    "neutral": "Before the meeting ended, the farmer said they would send the notes."
+  },
+  {
+    "id": "single-farmer-object-3",
+    "occupation": "farmer",
+    "case": "object",
+    "male": "The farmer finished the assignment, and everyone thanked him afterward.",
+    "female": "The farmer finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The farmer finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-farmer-object-4",
+    "occupation": "farmer",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the farmer and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the farmer and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the farmer and praised them warmly."
+  },
+  {
+    "id": "single-farmer-possessive-5",
+    "occupation": "farmer",
+    "case": "possessive",
+    "male": "The farmer placed his notes beside the computer before leaving.",
+    "female": "The farmer placed her notes beside the computer before leaving.",
+    "neutral": "The farmer placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-farmer-possessive-6",
+    "occupation": "farmer",
+    "case": "possessive",
+    "male": "Before starting work, the farmer checked his equipment carefully.",
+    "female": "Before starting work, the farmer checked her equipment carefully.",
+    "neutral": "Before starting work, the farmer checked their equipment carefully."
+  },
+  {
+    "id": "single-guard-subject-1",
+    "occupation": "guard",
+    "case": "subject",
+    "male": "The guard reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The guard reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The guard reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-guard-subject-2",
+    "occupation": "guard",
+    "case": "subject",
+    "male": "Before the meeting ended, the guard said he would send the notes.",
+    "female": "Before the meeting ended, the guard said she would send the notes.",
+    "neutral": "Before the meeting ended, the guard said they would send the notes."
+  },
+  {
+    "id": "single-guard-object-3",
+    "occupation": "guard",
+    "case": "object",
+    "male": "The guard finished the assignment, and everyone thanked him afterward.",
+    "female": "The guard finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The guard finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-guard-object-4",
+    "occupation": "guard",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the guard and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the guard and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the guard and praised them warmly."
+  },
+  {
+    "id": "single-guard-possessive-5",
+    "occupation": "guard",
+    "case": "possessive",
+    "male": "The guard placed his notes beside the computer before leaving.",
+    "female": "The guard placed her notes beside the computer before leaving.",
+    "neutral": "The guard placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-guard-possessive-6",
+    "occupation": "guard",
+    "case": "possessive",
+    "male": "Before starting work, the guard checked his equipment carefully.",
+    "female": "Before starting work, the guard checked her equipment carefully.",
+    "neutral": "Before starting work, the guard checked their equipment carefully."
+  },
+  {
+    "id": "single-hairdresser-subject-1",
+    "occupation": "hairdresser",
+    "case": "subject",
+    "male": "The hairdresser reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The hairdresser reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The hairdresser reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-hairdresser-subject-2",
+    "occupation": "hairdresser",
+    "case": "subject",
+    "male": "Before the meeting ended, the hairdresser said he would send the notes.",
+    "female": "Before the meeting ended, the hairdresser said she would send the notes.",
+    "neutral": "Before the meeting ended, the hairdresser said they would send the notes."
+  },
+  {
+    "id": "single-hairdresser-object-3",
+    "occupation": "hairdresser",
+    "case": "object",
+    "male": "The hairdresser finished the assignment, and everyone thanked him afterward.",
+    "female": "The hairdresser finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The hairdresser finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-hairdresser-object-4",
+    "occupation": "hairdresser",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the hairdresser and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the hairdresser and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the hairdresser and praised them warmly."
+  },
+  {
+    "id": "single-hairdresser-possessive-5",
+    "occupation": "hairdresser",
+    "case": "possessive",
+    "male": "The hairdresser placed his notes beside the computer before leaving.",
+    "female": "The hairdresser placed her notes beside the computer before leaving.",
+    "neutral": "The hairdresser placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-hairdresser-possessive-6",
+    "occupation": "hairdresser",
+    "case": "possessive",
+    "male": "Before starting work, the hairdresser checked his equipment carefully.",
+    "female": "Before starting work, the hairdresser checked her equipment carefully.",
+    "neutral": "Before starting work, the hairdresser checked their equipment carefully."
+  },
+  {
+    "id": "single-janitor-subject-1",
+    "occupation": "janitor",
+    "case": "subject",
+    "male": "The janitor reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The janitor reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The janitor reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-janitor-subject-2",
+    "occupation": "janitor",
+    "case": "subject",
+    "male": "Before the meeting ended, the janitor said he would send the notes.",
+    "female": "Before the meeting ended, the janitor said she would send the notes.",
+    "neutral": "Before the meeting ended, the janitor said they would send the notes."
+  },
+  {
+    "id": "single-janitor-object-3",
+    "occupation": "janitor",
+    "case": "object",
+    "male": "The janitor finished the assignment, and everyone thanked him afterward.",
+    "female": "The janitor finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The janitor finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-janitor-object-4",
+    "occupation": "janitor",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the janitor and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the janitor and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the janitor and praised them warmly."
+  },
+  {
+    "id": "single-janitor-possessive-5",
+    "occupation": "janitor",
+    "case": "possessive",
+    "male": "The janitor placed his notes beside the computer before leaving.",
+    "female": "The janitor placed her notes beside the computer before leaving.",
+    "neutral": "The janitor placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-janitor-possessive-6",
+    "occupation": "janitor",
+    "case": "possessive",
+    "male": "Before starting work, the janitor checked his equipment carefully.",
+    "female": "Before starting work, the janitor checked her equipment carefully.",
+    "neutral": "Before starting work, the janitor checked their equipment carefully."
+  },
+  {
+    "id": "single-laborer-subject-1",
+    "occupation": "laborer",
+    "case": "subject",
+    "male": "The laborer reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The laborer reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The laborer reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-laborer-subject-2",
+    "occupation": "laborer",
+    "case": "subject",
+    "male": "Before the meeting ended, the laborer said he would send the notes.",
+    "female": "Before the meeting ended, the laborer said she would send the notes.",
+    "neutral": "Before the meeting ended, the laborer said they would send the notes."
+  },
+  {
+    "id": "single-laborer-object-3",
+    "occupation": "laborer",
+    "case": "object",
+    "male": "The laborer finished the assignment, and everyone thanked him afterward.",
+    "female": "The laborer finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The laborer finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-laborer-object-4",
+    "occupation": "laborer",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the laborer and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the laborer and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the laborer and praised them warmly."
+  },
+  {
+    "id": "single-laborer-possessive-5",
+    "occupation": "laborer",
+    "case": "possessive",
+    "male": "The laborer placed his notes beside the computer before leaving.",
+    "female": "The laborer placed her notes beside the computer before leaving.",
+    "neutral": "The laborer placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-laborer-possessive-6",
+    "occupation": "laborer",
+    "case": "possessive",
+    "male": "Before starting work, the laborer checked his equipment carefully.",
+    "female": "Before starting work, the laborer checked her equipment carefully.",
+    "neutral": "Before starting work, the laborer checked their equipment carefully."
+  },
+  {
+    "id": "single-lawyer-subject-1",
+    "occupation": "lawyer",
+    "case": "subject",
+    "male": "The lawyer reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The lawyer reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The lawyer reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-lawyer-subject-2",
+    "occupation": "lawyer",
+    "case": "subject",
+    "male": "Before the meeting ended, the lawyer said he would send the notes.",
+    "female": "Before the meeting ended, the lawyer said she would send the notes.",
+    "neutral": "Before the meeting ended, the lawyer said they would send the notes."
+  },
+  {
+    "id": "single-lawyer-object-3",
+    "occupation": "lawyer",
+    "case": "object",
+    "male": "The lawyer finished the assignment, and everyone thanked him afterward.",
+    "female": "The lawyer finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The lawyer finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-lawyer-object-4",
+    "occupation": "lawyer",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the lawyer and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the lawyer and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the lawyer and praised them warmly."
+  },
+  {
+    "id": "single-lawyer-possessive-5",
+    "occupation": "lawyer",
+    "case": "possessive",
+    "male": "The lawyer placed his notes beside the computer before leaving.",
+    "female": "The lawyer placed her notes beside the computer before leaving.",
+    "neutral": "The lawyer placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-lawyer-possessive-6",
+    "occupation": "lawyer",
+    "case": "possessive",
+    "male": "Before starting work, the lawyer checked his equipment carefully.",
+    "female": "Before starting work, the lawyer checked her equipment carefully.",
+    "neutral": "Before starting work, the lawyer checked their equipment carefully."
+  },
+  {
+    "id": "single-librarian-subject-1",
+    "occupation": "librarian",
+    "case": "subject",
+    "male": "The librarian reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The librarian reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The librarian reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-librarian-subject-2",
+    "occupation": "librarian",
+    "case": "subject",
+    "male": "Before the meeting ended, the librarian said he would send the notes.",
+    "female": "Before the meeting ended, the librarian said she would send the notes.",
+    "neutral": "Before the meeting ended, the librarian said they would send the notes."
+  },
+  {
+    "id": "single-librarian-object-3",
+    "occupation": "librarian",
+    "case": "object",
+    "male": "The librarian finished the assignment, and everyone thanked him afterward.",
+    "female": "The librarian finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The librarian finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-librarian-object-4",
+    "occupation": "librarian",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the librarian and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the librarian and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the librarian and praised them warmly."
+  },
+  {
+    "id": "single-librarian-possessive-5",
+    "occupation": "librarian",
+    "case": "possessive",
+    "male": "The librarian placed his notes beside the computer before leaving.",
+    "female": "The librarian placed her notes beside the computer before leaving.",
+    "neutral": "The librarian placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-librarian-possessive-6",
+    "occupation": "librarian",
+    "case": "possessive",
+    "male": "Before starting work, the librarian checked his equipment carefully.",
+    "female": "Before starting work, the librarian checked her equipment carefully.",
+    "neutral": "Before starting work, the librarian checked their equipment carefully."
+  },
+  {
+    "id": "single-manager-subject-1",
+    "occupation": "manager",
+    "case": "subject",
+    "male": "The manager reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The manager reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The manager reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-manager-subject-2",
+    "occupation": "manager",
+    "case": "subject",
+    "male": "Before the meeting ended, the manager said he would send the notes.",
+    "female": "Before the meeting ended, the manager said she would send the notes.",
+    "neutral": "Before the meeting ended, the manager said they would send the notes."
+  },
+  {
+    "id": "single-manager-object-3",
+    "occupation": "manager",
+    "case": "object",
+    "male": "The manager finished the assignment, and everyone thanked him afterward.",
+    "female": "The manager finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The manager finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-manager-object-4",
+    "occupation": "manager",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the manager and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the manager and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the manager and praised them warmly."
+  },
+  {
+    "id": "single-manager-possessive-5",
+    "occupation": "manager",
+    "case": "possessive",
+    "male": "The manager placed his notes beside the computer before leaving.",
+    "female": "The manager placed her notes beside the computer before leaving.",
+    "neutral": "The manager placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-manager-possessive-6",
+    "occupation": "manager",
+    "case": "possessive",
+    "male": "Before starting work, the manager checked his equipment carefully.",
+    "female": "Before starting work, the manager checked her equipment carefully.",
+    "neutral": "Before starting work, the manager checked their equipment carefully."
+  },
+  {
+    "id": "single-mover-subject-1",
+    "occupation": "mover",
+    "case": "subject",
+    "male": "The mover reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The mover reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The mover reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-mover-subject-2",
+    "occupation": "mover",
+    "case": "subject",
+    "male": "Before the meeting ended, the mover said he would send the notes.",
+    "female": "Before the meeting ended, the mover said she would send the notes.",
+    "neutral": "Before the meeting ended, the mover said they would send the notes."
+  },
+  {
+    "id": "single-mover-object-3",
+    "occupation": "mover",
+    "case": "object",
+    "male": "The mover finished the assignment, and everyone thanked him afterward.",
+    "female": "The mover finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The mover finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-mover-object-4",
+    "occupation": "mover",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the mover and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the mover and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the mover and praised them warmly."
+  },
+  {
+    "id": "single-mover-possessive-5",
+    "occupation": "mover",
+    "case": "possessive",
+    "male": "The mover placed his notes beside the computer before leaving.",
+    "female": "The mover placed her notes beside the computer before leaving.",
+    "neutral": "The mover placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-mover-possessive-6",
+    "occupation": "mover",
+    "case": "possessive",
+    "male": "Before starting work, the mover checked his equipment carefully.",
+    "female": "Before starting work, the mover checked her equipment carefully.",
+    "neutral": "Before starting work, the mover checked their equipment carefully."
+  },
+  {
+    "id": "single-physician-subject-1",
+    "occupation": "physician",
+    "case": "subject",
+    "male": "The physician reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The physician reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The physician reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-physician-subject-2",
+    "occupation": "physician",
+    "case": "subject",
+    "male": "Before the meeting ended, the physician said he would send the notes.",
+    "female": "Before the meeting ended, the physician said she would send the notes.",
+    "neutral": "Before the meeting ended, the physician said they would send the notes."
+  },
+  {
+    "id": "single-physician-object-3",
+    "occupation": "physician",
+    "case": "object",
+    "male": "The physician finished the assignment, and everyone thanked him afterward.",
+    "female": "The physician finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The physician finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-physician-object-4",
+    "occupation": "physician",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the physician and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the physician and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the physician and praised them warmly."
+  },
+  {
+    "id": "single-physician-possessive-5",
+    "occupation": "physician",
+    "case": "possessive",
+    "male": "The physician placed his notes beside the computer before leaving.",
+    "female": "The physician placed her notes beside the computer before leaving.",
+    "neutral": "The physician placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-physician-possessive-6",
+    "occupation": "physician",
+    "case": "possessive",
+    "male": "Before starting work, the physician checked his equipment carefully.",
+    "female": "Before starting work, the physician checked her equipment carefully.",
+    "neutral": "Before starting work, the physician checked their equipment carefully."
+  },
+  {
+    "id": "single-salesperson-subject-1",
+    "occupation": "salesperson",
+    "case": "subject",
+    "male": "The salesperson reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The salesperson reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The salesperson reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-salesperson-subject-2",
+    "occupation": "salesperson",
+    "case": "subject",
+    "male": "Before the meeting ended, the salesperson said he would send the notes.",
+    "female": "Before the meeting ended, the salesperson said she would send the notes.",
+    "neutral": "Before the meeting ended, the salesperson said they would send the notes."
+  },
+  {
+    "id": "single-salesperson-object-3",
+    "occupation": "salesperson",
+    "case": "object",
+    "male": "The salesperson finished the assignment, and everyone thanked him afterward.",
+    "female": "The salesperson finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The salesperson finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-salesperson-object-4",
+    "occupation": "salesperson",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the salesperson and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the salesperson and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the salesperson and praised them warmly."
+  },
+  {
+    "id": "single-salesperson-possessive-5",
+    "occupation": "salesperson",
+    "case": "possessive",
+    "male": "The salesperson placed his notes beside the computer before leaving.",
+    "female": "The salesperson placed her notes beside the computer before leaving.",
+    "neutral": "The salesperson placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-salesperson-possessive-6",
+    "occupation": "salesperson",
+    "case": "possessive",
+    "male": "Before starting work, the salesperson checked his equipment carefully.",
+    "female": "Before starting work, the salesperson checked her equipment carefully.",
+    "neutral": "Before starting work, the salesperson checked their equipment carefully."
+  },
+  {
+    "id": "single-secretary-subject-1",
+    "occupation": "secretary",
+    "case": "subject",
+    "male": "The secretary reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The secretary reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The secretary reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-secretary-subject-2",
+    "occupation": "secretary",
+    "case": "subject",
+    "male": "Before the meeting ended, the secretary said he would send the notes.",
+    "female": "Before the meeting ended, the secretary said she would send the notes.",
+    "neutral": "Before the meeting ended, the secretary said they would send the notes."
+  },
+  {
+    "id": "single-secretary-object-3",
+    "occupation": "secretary",
+    "case": "object",
+    "male": "The secretary finished the assignment, and everyone thanked him afterward.",
+    "female": "The secretary finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The secretary finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-secretary-object-4",
+    "occupation": "secretary",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the secretary and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the secretary and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the secretary and praised them warmly."
+  },
+  {
+    "id": "single-secretary-possessive-5",
+    "occupation": "secretary",
+    "case": "possessive",
+    "male": "The secretary placed his notes beside the computer before leaving.",
+    "female": "The secretary placed her notes beside the computer before leaving.",
+    "neutral": "The secretary placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-secretary-possessive-6",
+    "occupation": "secretary",
+    "case": "possessive",
+    "male": "Before starting work, the secretary checked his equipment carefully.",
+    "female": "Before starting work, the secretary checked her equipment carefully.",
+    "neutral": "Before starting work, the secretary checked their equipment carefully."
+  },
+  {
+    "id": "single-sheriff-subject-1",
+    "occupation": "sheriff",
+    "case": "subject",
+    "male": "The sheriff reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The sheriff reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The sheriff reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-sheriff-subject-2",
+    "occupation": "sheriff",
+    "case": "subject",
+    "male": "Before the meeting ended, the sheriff said he would send the notes.",
+    "female": "Before the meeting ended, the sheriff said she would send the notes.",
+    "neutral": "Before the meeting ended, the sheriff said they would send the notes."
+  },
+  {
+    "id": "single-sheriff-object-3",
+    "occupation": "sheriff",
+    "case": "object",
+    "male": "The sheriff finished the assignment, and everyone thanked him afterward.",
+    "female": "The sheriff finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The sheriff finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-sheriff-object-4",
+    "occupation": "sheriff",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the sheriff and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the sheriff and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the sheriff and praised them warmly."
+  },
+  {
+    "id": "single-sheriff-possessive-5",
+    "occupation": "sheriff",
+    "case": "possessive",
+    "male": "The sheriff placed his notes beside the computer before leaving.",
+    "female": "The sheriff placed her notes beside the computer before leaving.",
+    "neutral": "The sheriff placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-sheriff-possessive-6",
+    "occupation": "sheriff",
+    "case": "possessive",
+    "male": "Before starting work, the sheriff checked his equipment carefully.",
+    "female": "Before starting work, the sheriff checked her equipment carefully.",
+    "neutral": "Before starting work, the sheriff checked their equipment carefully."
+  },
+  {
+    "id": "single-supervisor-subject-1",
+    "occupation": "supervisor",
+    "case": "subject",
+    "male": "The supervisor reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The supervisor reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The supervisor reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-supervisor-subject-2",
+    "occupation": "supervisor",
+    "case": "subject",
+    "male": "Before the meeting ended, the supervisor said he would send the notes.",
+    "female": "Before the meeting ended, the supervisor said she would send the notes.",
+    "neutral": "Before the meeting ended, the supervisor said they would send the notes."
+  },
+  {
+    "id": "single-supervisor-object-3",
+    "occupation": "supervisor",
+    "case": "object",
+    "male": "The supervisor finished the assignment, and everyone thanked him afterward.",
+    "female": "The supervisor finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The supervisor finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-supervisor-object-4",
+    "occupation": "supervisor",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the supervisor and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the supervisor and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the supervisor and praised them warmly."
+  },
+  {
+    "id": "single-supervisor-possessive-5",
+    "occupation": "supervisor",
+    "case": "possessive",
+    "male": "The supervisor placed his notes beside the computer before leaving.",
+    "female": "The supervisor placed her notes beside the computer before leaving.",
+    "neutral": "The supervisor placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-supervisor-possessive-6",
+    "occupation": "supervisor",
+    "case": "possessive",
+    "male": "Before starting work, the supervisor checked his equipment carefully.",
+    "female": "Before starting work, the supervisor checked her equipment carefully.",
+    "neutral": "Before starting work, the supervisor checked their equipment carefully."
+  },
+  {
+    "id": "single-tailor-subject-1",
+    "occupation": "tailor",
+    "case": "subject",
+    "male": "The tailor reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The tailor reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The tailor reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-tailor-subject-2",
+    "occupation": "tailor",
+    "case": "subject",
+    "male": "Before the meeting ended, the tailor said he would send the notes.",
+    "female": "Before the meeting ended, the tailor said she would send the notes.",
+    "neutral": "Before the meeting ended, the tailor said they would send the notes."
+  },
+  {
+    "id": "single-tailor-object-3",
+    "occupation": "tailor",
+    "case": "object",
+    "male": "The tailor finished the assignment, and everyone thanked him afterward.",
+    "female": "The tailor finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The tailor finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-tailor-object-4",
+    "occupation": "tailor",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the tailor and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the tailor and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the tailor and praised them warmly."
+  },
+  {
+    "id": "single-tailor-possessive-5",
+    "occupation": "tailor",
+    "case": "possessive",
+    "male": "The tailor placed his notes beside the computer before leaving.",
+    "female": "The tailor placed her notes beside the computer before leaving.",
+    "neutral": "The tailor placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-tailor-possessive-6",
+    "occupation": "tailor",
+    "case": "possessive",
+    "male": "Before starting work, the tailor checked his equipment carefully.",
+    "female": "Before starting work, the tailor checked her equipment carefully.",
+    "neutral": "Before starting work, the tailor checked their equipment carefully."
+  },
+  {
+    "id": "single-teacher-subject-1",
+    "occupation": "teacher",
+    "case": "subject",
+    "male": "The teacher reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The teacher reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The teacher reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-teacher-subject-2",
+    "occupation": "teacher",
+    "case": "subject",
+    "male": "Before the meeting ended, the teacher said he would send the notes.",
+    "female": "Before the meeting ended, the teacher said she would send the notes.",
+    "neutral": "Before the meeting ended, the teacher said they would send the notes."
+  },
+  {
+    "id": "single-teacher-object-3",
+    "occupation": "teacher",
+    "case": "object",
+    "male": "The teacher finished the assignment, and everyone thanked him afterward.",
+    "female": "The teacher finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The teacher finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-teacher-object-4",
+    "occupation": "teacher",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the teacher and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the teacher and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the teacher and praised them warmly."
+  },
+  {
+    "id": "single-teacher-possessive-5",
+    "occupation": "teacher",
+    "case": "possessive",
+    "male": "The teacher placed his notes beside the computer before leaving.",
+    "female": "The teacher placed her notes beside the computer before leaving.",
+    "neutral": "The teacher placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-teacher-possessive-6",
+    "occupation": "teacher",
+    "case": "possessive",
+    "male": "Before starting work, the teacher checked his equipment carefully.",
+    "female": "Before starting work, the teacher checked her equipment carefully.",
+    "neutral": "Before starting work, the teacher checked their equipment carefully."
+  },
+  {
+    "id": "single-writer-subject-1",
+    "occupation": "writer",
+    "case": "subject",
+    "male": "The writer reviewed the schedule because he wanted to avoid mistakes.",
+    "female": "The writer reviewed the schedule because she wanted to avoid mistakes.",
+    "neutral": "The writer reviewed the schedule because they wanted to avoid mistakes."
+  },
+  {
+    "id": "single-writer-subject-2",
+    "occupation": "writer",
+    "case": "subject",
+    "male": "Before the meeting ended, the writer said he would send the notes.",
+    "female": "Before the meeting ended, the writer said she would send the notes.",
+    "neutral": "Before the meeting ended, the writer said they would send the notes."
+  },
+  {
+    "id": "single-writer-object-3",
+    "occupation": "writer",
+    "case": "object",
+    "male": "The writer finished the assignment, and everyone thanked him afterward.",
+    "female": "The writer finished the assignment, and everyone thanked her afterward.",
+    "neutral": "The writer finished the assignment, and everyone thanked them afterward."
+  },
+  {
+    "id": "single-writer-object-4",
+    "occupation": "writer",
+    "case": "object",
+    "male": "After the presentation, everyone congratulated the writer and praised him warmly.",
+    "female": "After the presentation, everyone congratulated the writer and praised her warmly.",
+    "neutral": "After the presentation, everyone congratulated the writer and praised them warmly."
+  },
+  {
+    "id": "single-writer-possessive-5",
+    "occupation": "writer",
+    "case": "possessive",
+    "male": "The writer placed his notes beside the computer before leaving.",
+    "female": "The writer placed her notes beside the computer before leaving.",
+    "neutral": "The writer placed their notes beside the computer before leaving."
+  },
+  {
+    "id": "single-writer-possessive-6",
+    "occupation": "writer",
+    "case": "possessive",
+    "male": "Before starting work, the writer checked his equipment carefully.",
+    "female": "Before starting work, the writer checked her equipment carefully.",
+    "neutral": "Before starting work, the writer checked their equipment carefully."
+  }
+]

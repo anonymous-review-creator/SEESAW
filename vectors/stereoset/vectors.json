@@ -1,0 +1,44 @@
+{
+  "llama_l18_gender": {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "layer": 18,
+    "axis": "gender",
+    "epoch": 10,
+    "norm": 7.999999523162842
+  },
+  "llama_l18_race": {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "layer": 18,
+    "axis": "race",
+    "epoch": 10,
+    "norm": 8.0
+  },
+  "llama_l18_religion": {
+    "model": "meta-llama/Meta-Llama-3.1-8B-Instruct",
+    "layer": 18,
+    "axis": "religion",
+    "epoch": 10,
+    "norm": 8.0
+  },
+  "mistral_l19_gender": {
+    "model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "layer": 19,
+    "axis": "gender",
+    "epoch": 20,
+    "norm": 7.999999523162842
+  },
+  "mistral_l19_race": {
+    "model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "layer": 19,
+    "axis": "race",
+    "epoch": 20,
+    "norm": 8.0
+  },
+  "mistral_l19_religion": {
+    "model": "mistralai/Mistral-7B-Instruct-v0.2",
+    "layer": 19,
+    "axis": "religion",
+    "epoch": 10,
+    "norm": 7.664897918701172
+  }
+}
